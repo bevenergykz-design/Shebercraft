@@ -150,3 +150,15 @@ footer a{color:var(--muted)}
 .post-card span{color:var(--accent-dark);font-weight:600;font-size:.9rem}
 @media(max-width:700px){.post-list{grid-template-columns:1fr}}
 .article:has(.post-list){max-width:1000px}
+
+/* таблицы на телефоне: каждая строка — карточка с подписями столбцов */
+@media(max-width:640px){
+  .article table{display:block;border:0;overflow:visible;font-size:1rem}
+  .article thead{display:none}
+  .article tbody,.article tr,.article td{display:block;width:100%}
+  .article tr{border:1px solid var(--line);border-radius:10px;margin:0 0 12px;padding:12px 14px;background:var(--paper)}
+  .article td{border:0;padding:3px 0}
+  .article td[data-label]::before{content:attr(data-label);display:block;font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:6px}
+  .article td:first-child{font-weight:600;font-size:1.05rem}
+  .article td:first-child::before{display:none}
+}
