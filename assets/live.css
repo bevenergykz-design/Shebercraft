@@ -162,3 +162,19 @@ footer a{color:var(--muted)}
   .article td:first-child{font-weight:600;font-size:1.05rem}
   .article td:first-child::before{display:none}
 }
+@media(max-width:520px){
+  .steps{grid-template-columns:1fr;gap:14px}
+  .hero .cta .btn{width:100%;text-align:center}
+}
+/* якоря не прячутся под липкой шапкой */
+section[id],h2[id]{scroll-margin-top:72px}
+@media(max-width:860px){
+  .about{gap:24px}
+  .about .portrait{max-width:240px;aspect-ratio:1/1;padding:0;border-radius:50%}
+  .about .portrait img{object-position:center 25%}
+  #lead-form .btn{width:100%}
+}
+@media(max-width:520px){.cta-box{padding:20px}.cta-box .btn{width:100%;text-align:center;margin:0 0 8px}}
+.case a[target]{display:inline-block;padding:8px 0}
+h1,h2{overflow-wrap:break-word;hyphens:auto}
+@media(max-width:380px){.article h1{font-size:1.75rem}}

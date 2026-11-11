@@ -39,3 +39,5 @@
 @media(max-width:800px){.sh-cols{grid-template-columns:1fr 1fr}.sh-cols>div:first-child{grid-column:1/-1}}
 /* старые страницы: убираем отступ под прежнюю фиксированную шапку */
 body.has-shell{padding-top:0!important}
+@media(max-width:800px){.sh-cols>div:last-child{grid-column:1/-1}.sh-footer li a{white-space:nowrap}}
+@media(max-width:400px){.sh-cols{grid-template-columns:1fr}}

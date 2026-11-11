@@ -65,6 +65,15 @@
       '<p class="chat-foot">' + T.foot + '</p>' +
     '</section>';
   document.body.appendChild(root);
+  // кнопка WhatsApp на всех страницах (на главных она уже есть в разметке)
+  if (!document.querySelector('.wa-float')) {
+    var wa = document.createElement('a');
+    wa.className = 'wa-float';
+    wa.href = 'https://wa.me/77072506680';
+    wa.setAttribute('aria-label', KK ? 'WhatsApp-қа жазу' : 'Написать в WhatsApp');
+    wa.textContent = 'WhatsApp';
+    document.body.appendChild(wa);
+  }
 
   var launch = root.querySelector('.chat-launch');
   var panel = root.querySelector('.chat-panel');
