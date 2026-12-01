@@ -19,6 +19,16 @@
 
 Сайт вместе с цифровым сотрудником — скидка 20%. Предоплата 50%. Домен, хостинг и исходники оформляются на клиента. Первый месяц после запуска ошибки исправляются бесплатно. Регулярные расходы цифрового сотрудника (языковая модель, сообщения WhatsApp у провайдера) оплачиваются отдельно.
 
+## Услуги по шагам бизнеса (полный список: https://shebercraft.kz/uslugi/)
+
+- Привлечь клиентов: создание сайта (https://shebercraft.kz/sozdanie-saitov/), интернет-магазин и каталог от 220 000 ₸ (https://shebercraft.kz/internet-magazin/), SEO-аудит и оптимизация (https://shebercraft.kz/seo-audit-sayta/)
+- Ответить первым: чат-бот для WhatsApp от 89 000 ₸ (https://shebercraft.kz/chat-bot-whatsapp/), Telegram-бот (https://shebercraft.kz/telegram-bot/), онлайн-запись клиентов (https://shebercraft.kz/onlayn-zapis-klientov/)
+- Продать: интеграция сайта, WhatsApp и Telegram с Битрикс24 и amoCRM (https://shebercraft.kz/integraciya-sayta-s-crm/), автоматизация отдела продаж (https://shebercraft.kz/avtomatizaciya-otdela-prodazh/)
+- Получить оплату: приём оплаты через Kaspi QR на сайте, счета для ТОО (https://shebercraft.kz/priem-oplaty-kaspi-na-sayte/)
+- Работать с клиентами: сайт с личным кабинетом и панелью управления заявками (https://shebercraft.kz/sayt-s-lichnym-kabinetom/)
+- Команда и знания: внедрение ИИ в бизнес — ассистенты для клиентов, база знаний для сотрудников (https://shebercraft.kz/vnedrenie-ii-v-biznes/)
+- Отраслевые решения: сайт для бухгалтерской компании (https://shebercraft.kz/sayt-dlya-buhgalterskoy-kompanii/), для юридической фирмы (https://shebercraft.kz/sayt-dlya-yuridicheskoy-firmy/), для клиники и стоматологии (https://shebercraft.kz/sayt-dlya-kliniki/)
+
 ## Цифровой сотрудник (чат-бот с ИИ, ИИ-ассистент, AI-агент)
 
 Его также называют чат-ботом с ИИ, ИИ-ассистентом или AI-агентом для бизнеса. Это AI-ассистент, обученный на прайсе, условиях и частых вопросах компании. Отвечает клиентам на сайте, в WhatsApp и Telegram на русском и казахском, собирает и квалифицирует заявки, передаёт их в Telegram или CRM (Битрикс24, amoCRM), а сложные вопросы — человеку. Не выдумывает цены и условия. Пример работает на https://shebercraft.kz (кнопка «Спросить сотрудника»).
@@ -37,6 +47,7 @@
 
 ## Работы
 
+- https://dialog-uchet.kz — бухгалтерская компания: калькулятор стоимости, оплата Kaspi QR, панель для сотрудников с заявками и сроками отчётов, 3 языка
 - https://verumpraxis.kz — юридическая фирма, сайт на 4 языках
 - https://dentalclinic.kz — стоматологическая клиника
 - https://rslv.live — клуб экспедиций для предпринимателей, 2 языка

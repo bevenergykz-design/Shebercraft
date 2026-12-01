@@ -178,3 +178,15 @@ section[id],h2[id]{scroll-margin-top:72px}
 .case a[target]{display:inline-block;padding:8px 0}
 h1,h2{overflow-wrap:break-word;hyphens:auto}
 @media(max-width:380px){.article h1{font-size:1.75rem}}
+
+/* главная: все услуги по шагам */
+.chain{margin-top:2.4rem;padding:26px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.chain h3{margin:0 0 1rem}
+.chain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 28px}
+.chain-grid b{display:block;margin-bottom:.4rem;font-size:.95rem}
+.chain-grid a{display:block;color:var(--accent-dark);text-decoration:none;padding:4px 0;font-size:.95rem}
+.chain-grid a:hover{text-decoration:underline}
+@media(max-width:860px){.chain-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.chain{padding:20px}.chain-grid{grid-template-columns:1fr}}
+.hero>*,.about>*,.contact>*,.case>*{min-width:0}
+@media(max-width:380px){.hero-card li{flex-wrap:wrap;gap:2px 8px}}
