@@ -19,6 +19,24 @@
 
 Сайт вместе с цифровым сотрудником — скидка 20%. Предоплата 50%. Домен, хостинг и исходники оформляются на клиента. Первый месяц после запуска ошибки исправляются бесплатно. Регулярные расходы цифрового сотрудника (языковая модель, сообщения WhatsApp у провайдера) оплачиваются отдельно.
 
+## Цены (прайс 2026, в тенге; подробно: https://shebercraft.kz/ceny/)
+
+- Сайт-визитка или лендинг — от 49 000 ₸, 7–10 дней (https://shebercraft.kz/sayt-vizitka/)
+- Сайт услуг на 5–7 страниц — от 120 000 ₸, около 2 недель
+- Интернет-магазин или каталог — от 220 000 ₸, 3–4 недели
+- Корпоративный сайт — от 250 000 ₸, 3–4 недели
+- Многоязычный сайт (казахский, русский, английский, китайский) — по формату сайта плюс языковые версии (https://shebercraft.kz/mnogoyazychnyy-sayt/)
+- Редизайн сайта — как новый сайт того же формата (https://shebercraft.kz/redizayn-sayta/); поддержка и доработка — после разбора (https://shebercraft.kz/podderzhka-sayta/)
+- Чат-бот с ИИ для WhatsApp, Telegram или сайта — 89 000 ₸; несколько каналов + CRM — 190 000 ₸ (https://shebercraft.kz/chat-bot-dlya-sayta/)
+- Битрикс24 «Старт» — 150 000 ₸; автоматизация бизнес-процессов — от 450 000 ₸
+- Сайт и чат-бот вместе — скидка 20%. Предоплата 50%.
+
+## Отрасли и города
+
+- Отраслевые сайты: автосервис (https://shebercraft.kz/sayt-dlya-avtoservisa/), салон красоты (https://shebercraft.kz/sayt-dlya-salona-krasoty/), строительство и ремонт (https://shebercraft.kz/sayt-dlya-stroitelnoy-kompanii/), туризм (https://shebercraft.kz/sayt-dlya-turisticheskoy-kompanii/), учебный центр (https://shebercraft.kz/sayt-dlya-uchebnogo-centra/), клининг (https://shebercraft.kz/sayt-dlya-kliningovoy-kompanii/)
+- Города (работа удалённо по всему Казахстану): Алматы, Астана, Шымкент (https://shebercraft.kz/sozdanie-saitov-shymkent/), Караганда (https://shebercraft.kz/sozdanie-saitov-karaganda/), Павлодар (https://shebercraft.kz/sozdanie-saitov-pavlodar/)
+- Об авторе: Виктор Малахов, больше 20 лет в ИТ (https://shebercraft.kz/obo-mne/)
+
 ## Услуги по шагам бизнеса (полный список: https://shebercraft.kz/uslugi/)
 
 - Привлечь клиентов: создание сайта (https://shebercraft.kz/sozdanie-saitov/), интернет-магазин и каталог от 220 000 ₸ (https://shebercraft.kz/internet-magazin/), SEO-аудит и оптимизация (https://shebercraft.kz/seo-audit-sayta/)
