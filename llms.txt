@@ -32,6 +32,15 @@
 - Битрикс24 «Старт» — 150 000 ₸; автоматизация бизнес-процессов — от 450 000 ₸
 - Сайт и чат-бот вместе — скидка 20%. Предоплата 50%.
 
+## Статьи с конкретными примерами
+
+- 15 примеров автоматизации малого бизнеса по отраслям: https://shebercraft.kz/blog/primery-avtomatizacii-biznesa/
+- ИИ в бизнесе: реальные кейсы Klarna, Bank of America, Kaspi, Halyk и что применить малому бизнесу: https://shebercraft.kz/blog/primery-ii-v-biznese/
+- Чат-бот WhatsApp: 8 сценариев с диалогами: https://shebercraft.kz/blog/chat-bot-whatsapp-primery/
+- Битрикс24: 12 примеров бизнес-процессов: https://shebercraft.kz/blog/bitrix24-primery-biznes-processov/
+- Автоматизация продаж: примеры и исследования: https://shebercraft.kz/blog/avtomatizaciya-prodazh-primery/
+- Оптимизация бизнес-процессов «было → стало»: https://shebercraft.kz/blog/optimizaciya-biznes-processov-primery/
+
 ## Отрасли и города
 
 - Отраслевые сайты: автосервис (https://shebercraft.kz/sayt-dlya-avtoservisa/), салон красоты (https://shebercraft.kz/sayt-dlya-salona-krasoty/), строительство и ремонт (https://shebercraft.kz/sayt-dlya-stroitelnoy-kompanii/), туризм (https://shebercraft.kz/sayt-dlya-turisticheskoy-kompanii/), учебный центр (https://shebercraft.kz/sayt-dlya-uchebnogo-centra/), клининг (https://shebercraft.kz/sayt-dlya-kliningovoy-kompanii/)

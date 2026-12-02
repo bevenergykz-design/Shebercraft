@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Чат-бот для WhatsApp: 8 сценариев с примерами диалогов</title>
+  <meta name="description" content="Примеры диалогов WhatsApp-бота для клиники, салона, автосервиса, бухгалтерии, магазина, курсов, недвижимости и доставки: что он собирает и когда зовёт человека." />
+  <link rel="canonical" href="https://shebercraft.kz/blog/chat-bot-whatsapp-primery/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://shebercraft.kz/blog/chat-bot-whatsapp-primery/" />
+  <meta property="og:site_name" content="Shebercraft" />
+  <meta property="og:title" content="Чат-бот для WhatsApp: 8 сценариев с примерами диалогов" />
+  <meta property="og:description" content="Примеры диалогов WhatsApp-бота для клиники, салона, автосервиса, бухгалтерии, магазина, курсов, недвижимости и доставки: что он собирает и когда зовёт человека." />
+  <meta property="og:image" content="https://shebercraft.kz/assets/og-image.jpg" />
+  <meta property="og:locale" content="ru_RU" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=c3c2530f" />
+  <link rel="stylesheet" href="/assets/live.css?v=884c5233" />
+  <link rel="stylesheet" href="/assets/chat.css?v=547d6da7" />
+  <link rel="stylesheet" href="/assets/shell.css?v=de78ad98" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Чат-бот для WhatsApp: 8 сценариев с примерами диалогов", "description": "Примеры диалогов WhatsApp-бота для клиники, салона, автосервиса, бухгалтерии, магазина, курсов, недвижимости и доставки: что он собирает и когда зовёт человека.", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "mainEntityOfPage": "https://shebercraft.kz/blog/chat-bot-whatsapp-primery/", "author": {"@type": "Person", "name": "Виктор Малахов", "url": "https://shebercraft.kz/"}, "publisher": {"@type": "Organization", "name": "Shebercraft", "url": "https://shebercraft.kz/"}, "image": "https://shebercraft.kz/assets/og-image.jpg", "inLanguage": "ru"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://shebercraft.kz/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://shebercraft.kz/blog/"}, {"@type": "ListItem", "position": 3, "name": "Чат-бот для WhatsApp: 8 сценариев с примерами диалогов", "item": "https://shebercraft.kz/blog/chat-bot-whatsapp-primery/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Это официальный WhatsApp или «серая» рассылка?", "acceptedAnswer": {"@type": "Answer", "text": "Я подключаю ботов через официальный WhatsApp Business Platform (API) от Meta через провайдера. Неофициальные способы подключения рискованны: номер могут заблокировать."}}, {"@type": "Question", "name": "Сколько стоят сообщения WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Meta с 1 июля 2025 года берёт оплату за доставленные сообщения по категориям шаблонов, а провайдер добавляет свой тариф. Точная сумма зависит от провайдера, страны и объёма, её считаем до запуска."}}, {"@type": "Question", "name": "Можно ли подключить бота к нашему текущему номеру?", "acceptedAnswer": {"@type": "Answer", "text": "Обычно да, но номер переводится на платформу WhatsApp Business, и условия зависят от провайдера. Иногда проще завести отдельный бизнес-номер. Это лучше обсудить до начала работ."}}, {"@type": "Question", "name": "Что если клиент хочет поговорить с человеком?", "acceptedAnswer": {"@type": "Answer", "text": "Он пишет «менеджер» или выбирает кнопку, и разговор передаётся сотруднику вместе со всей перепиской. Кроме того, бот сам передаёт диалог, если вопрос выходит за пределы его базы."}}, {"@type": "Question", "name": "Сколько стоит бот?", "acceptedAnswer": {"@type": "Answer", "text": "Чат-бот на один канал — 89 000 ₸, на несколько каналов (WhatsApp, Telegram, сайт) с передачей заявок в CRM — 190 000 ₸. Тарифы провайдера WhatsApp оплачиваются отдельно."}}]}</script>
+  <script>
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(113697899, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+  </script>
+</head>
+<body class="has-shell">
+
+<header class="sh-header">
+  <div class="sh-wrap">
+    <a class="sh-brand" href="/">Sheber<span>craft</span></a>
+    <button class="sh-burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="shNav">☰</button>
+    <nav class="sh-nav" id="shNav" aria-label="Основная навигация">
+      <a href="/uslugi/" data-sec="/uslugi,/sayt-s-,/priem-oplaty,/seo-audit,/vnedrenie,/prodvizhenie">Услуги</a>
+      <a href="/sozdanie-saitov/" data-sec="/sozdanie-saitov,/landing-sait,/korporativnyy-sait,/gotovye-sayty,/internet-magazin,/sayt-dlya,/sayt-vizitka,/mnogoyazychnyy,/redizayn,/podderzhka">Сайты</a>
+      <a href="/cifrovoy-sotrudnik/" data-sec="/cifrovoy-sotrudnik,/chat-bot,/telegram-bot,/onlayn-zapis">Чат-боты и ИИ</a>
+      <a href="/bitrix24-start/" data-sec="/bitrix24,/seo-dashboard,/integraciya,/avtomatizaciya-otdela">Битрикс24 и CRM</a>
+      <a href="/cases/" data-sec="/cases,/obo-mne">Работы</a>
+      <a href="/ceny/" data-sec="/ceny">Цены</a>
+      <a href="/blog/" data-sec="/blog">Блог</a>
+      <a class="sh-lang" href="/kk/" hreflang="kk" lang="kk" title="Қазақша нұсқа">Қаз</a>
+      <a class="sh-btn" href="/#contact">Обсудить проект</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="wrap article">
+    <nav class="crumbs" aria-label="Хлебные крошки"><a href="/">Главная</a> · <a href="/blog/">Блог</a></nav>
+    <p class="eyebrow">Примеры автоматизации · 2 декабря 2026 · 6 мин чтения</p>
+    <h1>Чат-бот для WhatsApp: 8 сценариев с примерами диалогов</h1>
+    <p class="lead">Проще всего понять, нужен ли вам чат-бот в WhatsApp, — посмотреть, как он разговаривает с клиентами. Ниже восемь сценариев для разных видов бизнеса: короткий пример диалога, что бот собирает, в какой момент подключается человек и что попадает в CRM.</p>
+    <p class="byline">Автор: Виктор Малахов — делаю сайты, цифровых сотрудников и автоматизацию на Битрикс24. <a href="/#about">Обо мне</a></p>
+
+    <h2>Сначала — коротко о том, как устроен WhatsApp для бизнеса</h2>
+<p>Бот для бизнеса подключается через официальный <strong>WhatsApp Business Platform</strong> (его часто называют WhatsApp Business API) от Meta. Работать с ним можно напрямую или через провайдера, который даёт панель, номер и инструменты.</p>
+<p>Как устроена оплата, по <a href="https://developers.facebook.com/docs/whatsapp/pricing/">документации Meta о ценах</a>:</p>
+<ul><li>С 1 июля 2025 года Meta берёт плату <strong>за каждое доставленное сообщение</strong>, а не за «разговор», как было раньше. Входящие сообщения от клиентов не оплачиваются.</li><li>Сообщения делятся на категории: <strong>маркетинговые</strong>, <strong>сервисные уведомления</strong> (utility — подтверждение заказа, напоминание о записи), <strong>аутентификация</strong> (коды подтверждения) и <strong>сервисные ответы</strong> на вопрос клиента.</li><li>Когда клиент пишет первым, открывается <strong>окно обслуживания на 24 часа</strong>: в нём можно отвечать свободным текстом. Вне окна бизнес может писать только по заранее одобренным шаблонам.</li><li>Ответы в окне обслуживания долго были бесплатными. С 1 октября 2026 года на каждый номер приходится 1 000 бесплатных сервисных сообщений в месяц, дальше они оплачиваются. Тогда же стали платными utility-сообщения внутри открытого окна.</li></ul>
+<p>К тарифам Meta провайдер добавляет свою абонентскую плату. Поэтому точную стоимость я считаю под ваш объём и провайдера до запуска, а не обещаю «копейки за сообщение».</p>
+<h2>1. Клиника: запись к врачу</h2>
+<ul><li><strong>Клиент:</strong> Здравствуйте, можно записаться к стоматологу?</li><li><strong>Бот:</strong> Здравствуйте! Подскажите, что беспокоит: боль, лечение, чистка или консультация?</li><li><strong>Клиент:</strong> Болит зуб.</li><li><strong>Бот:</strong> Есть время сегодня в 17:30 и завтра в 10:00 у терапевта. Какое удобно? И напишите, пожалуйста, имя.</li><li><strong>Клиент:</strong> Завтра в 10, Айгерим.</li><li><strong>Бот:</strong> Записала: завтра, 10:00. Напомню утром. Если нужно перенести — просто напишите.</li></ul>
+<p><strong>Собирает:</strong> имя, причину обращения, выбранное время, номер (он уже есть в WhatsApp).</p>
+<p><strong>Передаёт человеку:</strong> при острой боли, отёке, травме, вопросах о противопоказаниях. Медицинских советов бот не даёт.</p>
+<p><strong>В CRM:</strong> контакт, запись с врачом и временем, источник «WhatsApp». Подробнее: <a href="/onlayn-zapis-klientov/">онлайн-запись</a> и <a href="/sayt-dlya-kliniki/">сайт для клиники</a>.</p>
+<h2>2. Салон красоты: запись к мастеру</h2>
+<ul><li><strong>Клиент:</strong> Сколько стоит маникюр с покрытием?</li><li><strong>Бот:</strong> Маникюр с покрытием — от [цена из вашего прайса]. Записать? Есть мастер Дина, свободно в субботу в 12:00 и 15:00.</li><li><strong>Клиент:</strong> Давайте в 15:00.</li><li><strong>Бот:</strong> Готово, суббота 15:00, мастер Дина. За день пришлю напоминание.</li></ul>
+<p><strong>Собирает:</strong> услугу, мастера, время, имя.</p>
+<p><strong>Передаёт человеку:</strong> при жалобах, сложных услугах (наращивание, окрашивание с оценкой волос по фото), запросах на скидку.</p>
+<p><strong>В CRM:</strong> запись, услуга, мастер; через несколько недель — задача на повторное приглашение. Подробнее: <a href="/sayt-dlya-salona-krasoty/">сайт для салона красоты</a>.</p>
+<h2>3. Автосервис: заявка на ремонт</h2>
+<ul><li><strong>Клиент:</strong> Стук в подвеске спереди, можно посмотреть?</li><li><strong>Бот:</strong> Конечно. Напишите марку, модель и год машины.</li><li><strong>Клиент:</strong> Toyota Camry 2017.</li><li><strong>Бот:</strong> Диагностика подвески — [цена из прайса]. Свободно завтра в 9:00 и 14:00. Какое время удобно?</li><li><strong>Клиент:</strong> В 9.</li><li><strong>Бот:</strong> Записал. Адрес и карта — ниже. Мастер сообщит стоимость ремонта после диагностики.</li></ul>
+<p><strong>Собирает:</strong> авто, симптом, время визита.</p>
+<p><strong>Передаёт человеку:</strong> вопросы о точной стоимости ремонта, гарантийные случаи, эвакуатор.</p>
+<p><strong>В CRM:</strong> клиент, автомобиль, заказ-наряд на этапе «Запись». Дальше клиент получает сообщения о смене статуса ремонта. Подробнее: <a href="/sayt-dlya-avtoservisa/">сайт для автосервиса</a>.</p>
+<h2>4. Бухгалтерская компания: первичная консультация</h2>
+<ul><li><strong>Клиент:</strong> Сколько стоит вести бухгалтерию ТОО?</li><li><strong>Бот:</strong> Зависит от режима налогообложения, количества сотрудников и операций в месяц. Подскажите: какой у вас режим и сколько сотрудников?</li><li><strong>Клиент:</strong> Упрощёнка, 3 человека.</li><li><strong>Бот:</strong> Ориентировочно [диапазон из вашего прайса]. Точную стоимость назовёт бухгалтер. Передать ему заявку? Как к вам обращаться?</li></ul>
+<p><strong>Собирает:</strong> форму (ИП или ТОО), режим, число сотрудников, примерный объём операций, имя.</p>
+<p><strong>Передаёт человеку:</strong> всегда перед расчётом окончательной цены, а также при вопросах о проверках, штрафах и сложных налоговых ситуациях.</p>
+<p><strong>В CRM:</strong> лид с параметрами для расчёта. Похожую логику с калькулятором стоимости, оплатой Kaspi QR и панелью сотрудников я сделал на сайте бухгалтерской компании <a href="https://dialog-uchet.kz">dialog-uchet.kz</a>. Подробнее: <a href="/sayt-dlya-buhgalterskoy-kompanii/">сайт для бухгалтерской компании</a>.</p>
+<h2>5. Интернет-магазин: наличие и заказ</h2>
+<ul><li><strong>Клиент:</strong> Есть кроссовки из каталога, 42 размер?</li><li><strong>Бот:</strong> Пришлите ссылку или название модели — проверю.</li><li><strong>Клиент:</strong> [ссылка]</li><li><strong>Бот:</strong> 42 размер есть, 2 пары. Оформить заказ? Доставка по Алматы — завтра, по Казахстану — [срок].</li><li><strong>Клиент:</strong> Да, в Астану.</li><li><strong>Бот:</strong> Напишите адрес и имя получателя. После этого пришлю ссылку на оплату.</li></ul>
+<p><strong>Собирает:</strong> товар, размер, адрес, имя, способ доставки.</p>
+<p><strong>Передаёт человеку:</strong> возвраты и обмены, претензии по качеству, оптовые запросы.</p>
+<p><strong>В CRM:</strong> заказ с товаром и статусом оплаты; остатки бот берёт из каталога или 1С. Подробнее: <a href="/internet-magazin/">интернет-магазин</a> и <a href="/priem-oplaty-kaspi-na-sayte/">оплата Kaspi на сайте</a>.</p>
+<h2>6. Учебный центр или курсы: пробный урок</h2>
+<ul><li><strong>Клиент:</strong> Есть английский для ребёнка 10 лет?</li><li><strong>Бот:</strong> Да, есть группы для 9–11 лет, 2 раза в неделю. Запишем на бесплатное пробное занятие? Какие дни удобнее: будни после 15:00 или выходные?</li><li><strong>Клиент:</strong> Выходные.</li><li><strong>Бот:</strong> Пробное — в субботу в 11:00. Напишите имя ребёнка и ваше имя.</li></ul>
+<p><strong>Собирает:</strong> возраст, уровень, удобное время, имена ребёнка и родителя.</p>
+<p><strong>Передаёт человеку:</strong> после пробного урока — для разговора об оплате и группе; при вопросах об индивидуальных занятиях.</p>
+<p><strong>В CRM:</strong> лид на этапе «Пробный урок», после урока — задача менеджеру.</p>
+<h2>7. Недвижимость: заявка по объекту</h2>
+<ul><li><strong>Клиент:</strong> Квартира на Абая ещё продаётся?</li><li><strong>Бот:</strong> Да, объект в продаже. Подскажите: вы рассматриваете покупку за свои средства, в ипотеку или с продажей своей квартиры?</li><li><strong>Клиент:</strong> Ипотека.</li><li><strong>Бот:</strong> Понял. Когда вам удобно посмотреть квартиру? Агент Ерлан свободен в четверг и пятницу после 18:00.</li></ul>
+<p><strong>Собирает:</strong> объект, способ оплаты, бюджет, удобное время показа.</p>
+<p><strong>Передаёт человеку:</strong> сразу после назначения показа — агенту объекта; при торге и юридических вопросах.</p>
+<p><strong>В CRM:</strong> сделка по объекту с назначенным агентом и показом. Подробнее: <a href="/avtomatizaciya-otdela-prodazh/">автоматизация отдела продаж</a>.</p>
+<h2>8. Доставка еды: приём заказа</h2>
+<ul><li><strong>Клиент:</strong> Хочу заказать 2 пиццы.</li><li><strong>Бот:</strong> Вот меню [ссылка]. Какие пиццы и какой размер?</li><li><strong>Клиент:</strong> Маргарита и пепперони, большие.</li><li><strong>Бот:</strong> Итого [сумма]. Напишите адрес доставки. Оплата — по ссылке или курьеру?</li><li><strong>Клиент:</strong> [адрес], по ссылке.</li><li><strong>Бот:</strong> Ссылка на оплату ниже. Как только оплата пройдёт, заказ уйдёт на кухню. Ориентировочное время доставки — [время].</li></ul>
+<p><strong>Собирает:</strong> состав заказа, адрес, способ оплаты, телефон.</p>
+<p><strong>Передаёт человеку:</strong> при жалобе на опоздание или качество, при изменении уже готовящегося заказа.</p>
+<p><strong>В CRM или Telegram-чат кухни:</strong> заказ одним сообщением с адресом и статусом оплаты.</p>
+<h2>Что общего во всех сценариях</h2>
+<table><thead><tr><th>Задача бота</th><th>Как это выглядит</th></tr></thead><tbody><tr><td data-label="Задача бота">Ответить на частый вопрос</td><td data-label="Как это выглядит">Цена, график, адрес, наличие — по утверждённой базе</td></tr><tr><td data-label="Задача бота">Задать уточняющие вопросы</td><td data-label="Как это выглядит">2–4 вопроса, без длинных анкет</td></tr><tr><td data-label="Задача бота">Записать или принять заказ</td><td data-label="Как это выглядит">Время, услуга, адрес, оплата</td></tr><tr><td data-label="Задача бота">Передать человеку</td><td data-label="Как это выглядит">Жалобы, нестандартные вопросы, деньги, медицина, право</td></tr><tr><td data-label="Задача бота">Сохранить данные</td><td data-label="Как это выглядит">Контакт, параметры, переписка — в CRM или Telegram</td></tr></tbody></table>
+<h2>Мои правила для WhatsApp-ботов</h2>
+<ol><li><strong>Бот представляется ассистентом компании.</strong> Клиенты спокойно к этому относятся, если ответ быстрый и по делу.</li><li><strong>Всегда есть выход к человеку.</strong> Слово «менеджер» или кнопка должны работать в любой точке диалога.</li><li><strong>Цены и условия — только из вашей базы.</strong> Если ответа нет, бот так и говорит и передаёт вопрос сотруднику.</li><li><strong>Не больше 3–4 вопросов подряд.</strong> Длинная анкета в мессенджере раздражает.</li><li><strong>Рассылки — только по согласию.</strong> Маркетинговые сообщения в WhatsApp платные и требуют одобренных шаблонов, а лишний спам приводит к жалобам и ограничениям номера.</li></ol>
+<h2>Как я запускаю бота</h2>
+<ol><li><strong>Собираем вопросы.</strong> Вы присылаете переписки или список частых вопросов, я группирую их по темам.</li><li><strong>Пишем базу ответов.</strong> Цены, условия, график, адреса — всё, что бот имеет право говорить. Это вы утверждаете сами.</li><li><strong>Настраиваем сценарии.</strong> Какие данные собирать, когда передавать человеку, куда отправлять заявку: в Битрикс24, другую CRM или Telegram.</li><li><strong>Подключаем номер</strong> через провайдера WhatsApp Business Platform и согласуем шаблоны сообщений для напоминаний.</li><li><strong>Тестируем</strong> на реальных вопросах, потом запускаем и первые недели читаем диалоги, дополняя базу.</li></ol>
+<p>Обычно самое долгое на этом пути — не программирование, а согласование ответов внутри компании.</p>
+<h2>Сколько стоит</h2>
+<p>Чат-бот на один канал — 89 000 ₸. Бот для нескольких каналов (WhatsApp, <a href="/telegram-bot/">Telegram</a>, <a href="/chat-bot-dlya-sayta/">сайт</a>) с передачей заявок в CRM — 190 000 ₸. Сообщения WhatsApp оплачиваются отдельно по тарифу провайдера и Meta. Подробнее на страницах <a href="/chat-bot-whatsapp/">чат-бот для WhatsApp</a> и <a href="/ceny/">цены</a>.</p>
+
+    <aside class="cta-box">
+      <h3>Хотите обсудить свою задачу?</h3>
+      <p>Пришлите 10–15 вопросов, которые клиенты чаще всего задают вам в WhatsApp, — покажу, как бот будет на них отвечать и где передавать разговор менеджеру.</p>
+      <p><a class="btn" href="/#contact">Рассказать о задаче</a> <a class="btn ghost" href="#" data-open-chat>Спросить цифрового сотрудника</a></p>
+    </aside>
+
+    <h2>Частые вопросы</h2>
+    <details><summary>Это официальный WhatsApp или «серая» рассылка?</summary><p>Я подключаю ботов через официальный WhatsApp Business Platform (API) от Meta через провайдера. Неофициальные способы подключения рискованны: номер могут заблокировать.</p></details><details><summary>Сколько стоят сообщения WhatsApp?</summary><p>Meta с 1 июля 2025 года берёт оплату за доставленные сообщения по категориям шаблонов, а провайдер добавляет свой тариф. Точная сумма зависит от провайдера, страны и объёма, её считаем до запуска.</p></details><details><summary>Можно ли подключить бота к нашему текущему номеру?</summary><p>Обычно да, но номер переводится на платформу WhatsApp Business, и условия зависят от провайдера. Иногда проще завести отдельный бизнес-номер. Это лучше обсудить до начала работ.</p></details><details><summary>Что если клиент хочет поговорить с человеком?</summary><p>Он пишет «менеджер» или выбирает кнопку, и разговор передаётся сотруднику вместе со всей перепиской. Кроме того, бот сам передаёт диалог, если вопрос выходит за пределы его базы.</p></details><details><summary>Сколько стоит бот?</summary><p>Чат-бот на один канал — 89 000 ₸, на несколько каналов (WhatsApp, Telegram, сайт) с передачей заявок в CRM — 190 000 ₸. Тарифы провайдера WhatsApp оплачиваются отдельно.</p></details>
+
+    <h3>Читайте также</h3>
+    <ul class="related"><li><a href="/chat-bot-whatsapp/">Чат-бот для WhatsApp</a></li><li><a href="/integraciya-sayta-s-crm/">Интеграция с CRM</a></li><li><a href="/onlayn-zapis-klientov/">Онлайн-запись клиентов</a></li><li><a href="/telegram-bot/">Telegram-бот</a></li></ul>
+  </article>
+</main>
+
+<footer class="sh-footer">
+  <div class="sh-wrap">
+    <div class="sh-cols">
+      <div>
+        <a class="sh-brand" href="/">Sheber<span>craft</span></a>
+        <p class="sh-about">Сайты, цифровые сотрудники и автоматизация бизнеса в Казахстане. Работаю удалённо, напрямую с клиентом.</p>
+        <p class="sh-about"><a href="/obo-mne/">Обо мне — Виктор Малахов</a></p>
+      </div>
+      <div>
+        <h5>Сайты</h5>
+        <ul>
+          <li><a href="/sozdanie-saitov/">Создание сайтов</a></li>
+          <li><a href="/sayt-vizitka/">Сайт-визитка</a></li>
+          <li><a href="/landing-sait/">Лендинг</a></li>
+          <li><a href="/korporativnyy-sait/">Корпоративный сайт</a></li>
+          <li><a href="/internet-magazin/">Интернет-магазин</a></li>
+          <li><a href="/mnogoyazychnyy-sayt/">Сайт на нескольких языках</a></li>
+          <li><a href="/gotovye-sayty/">Готовые сайты</a></li>
+          <li><a href="/redizayn-sayta/">Редизайн</a></li>
+          <li><a href="/podderzhka-sayta/">Поддержка сайта</a></li>
+          <li><a href="/prodvizhenie-sayta/">Продвижение сайта</a></li>
+          <li><a href="/seo-audit-sayta/">SEO-аудит</a></li>
+          <li><a href="/ceny/">Цены</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Автоматизация</h5>
+        <ul>
+          <li><a href="/uslugi/">Все услуги</a></li>
+          <li><a href="/chat-bot-whatsapp/">Чат-бот для WhatsApp</a></li>
+          <li><a href="/telegram-bot/">Telegram-бот</a></li>
+          <li><a href="/chat-bot-dlya-sayta/">Чат-бот для сайта</a></li>
+          <li><a href="/cifrovoy-sotrudnik/">Цифровой сотрудник</a></li>
+          <li><a href="/onlayn-zapis-klientov/">Онлайн-запись</a></li>
+          <li><a href="/integraciya-sayta-s-crm/">Интеграция с CRM</a></li>
+          <li><a href="/bitrix24-start/">Битрикс24 «Старт»</a></li>
+          <li><a href="/avtomatizaciya-otdela-prodazh/">Отдел продаж</a></li>
+          <li><a href="/priem-oplaty-kaspi-na-sayte/">Оплата Kaspi на сайте</a></li>
+          <li><a href="/vnedrenie-ii-v-biznes/">ИИ для бизнеса</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Отраслям</h5>
+        <ul>
+          <li><a href="/sayt-dlya-buhgalterskoy-kompanii/">Бухгалтерии</a></li>
+          <li><a href="/sayt-dlya-yuridicheskoy-firmy/">Юристы</a></li>
+          <li><a href="/sayt-dlya-kliniki/">Клиники</a></li>
+          <li><a href="/sayt-dlya-avtoservisa/">Автосервисы</a></li>
+          <li><a href="/sayt-dlya-salona-krasoty/">Салоны красоты</a></li>
+          <li><a href="/sayt-dlya-stroitelnoy-kompanii/">Строительство</a></li>
+          <li><a href="/sayt-dlya-turisticheskoy-kompanii/">Туризм</a></li>
+          <li><a href="/sayt-dlya-uchebnogo-centra/">Учебные центры</a></li>
+          <li><a href="/sayt-dlya-kliningovoy-kompanii/">Клининг</a></li>
+        </ul>
+        <h5>Города</h5>
+        <ul>
+          <li><a href="/sozdanie-saitov-almaty/">Алматы</a></li>
+          <li><a href="/sozdanie-saitov-astana/">Астана</a></li>
+          <li><a href="/sozdanie-saitov-shymkent/">Шымкент</a></li>
+          <li><a href="/sozdanie-saitov-karaganda/">Караганда</a></li>
+          <li><a href="/sozdanie-saitov-pavlodar/">Павлодар</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Контакты</h5>
+        <ul>
+          <li><a href="https://wa.me/77072506680">WhatsApp +7 707 250-66-80</a></li>
+          <li><a href="https://t.me/sheber_craft">Telegram @sheber_craft</a></li>
+          <li><a href="https://instagram.com/sheber_craft">Instagram</a></li>
+          <li><a href="mailto:info@shebercraft.kz">info@shebercraft.kz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="sh-bottom">
+      <span>© Shebercraft, Казахстан · работаю удалённо</span>
+      <span><a href="/cases/">Работы</a> · <a href="/blog/">Блог</a> · <a href="/politika-konfidencialnosti/">Политика конфиденциальности</a> · <a href="/kk/" hreflang="kk" lang="kk">Қазақша</a> · <a href="/en/">English</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/chat.js?v=82d9c7fd" defer></script>
+<script src="/assets/shell.js?v=72c5916e" defer></script>
+</body>
+</html>
