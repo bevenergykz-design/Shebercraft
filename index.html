@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=c3c2530f" />
-  <link rel="stylesheet" href="/assets/live.css?v=884c5233" />
+  <link rel="stylesheet" href="/assets/live.css?v=aac91248" />
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -110,7 +110,7 @@
       <p class="lead">Сайт под ключ для вашего бизнеса — и, если нужно, цифровой сотрудник на нём: чат-бот с ИИ, который отвечает на вопросы посетителей на сайте и в WhatsApp, пока вы заняты или спите.</p>
       <div class="cta">
         <a class="btn" href="#contact">Рассказать о задаче</a>
-        <a class="btn ghost" href="#works">Посмотреть мои сайты</a>
+        <a class="btn ghost" href="#calc">Рассчитать стоимость</a>
       </div>
       <p class="note">Работаю с клиентами по всему Казахстану: созвон, переписка в WhatsApp, договор онлайн.</p>
     </div>
@@ -163,6 +163,45 @@
         <div><b>6. Команда и контроль</b><a href="/vnedrenie-ii-v-biznes/">Внедрение ИИ в бизнес</a><a href="/seo-dashboard/">SEO-дашборд</a><a href="/podderzhka-sayta/">Поддержка и доработка сайта</a></div>
       </div>
       <p><a class="more" href="/uslugi/">Все услуги с ценами →</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="calc">
+  <div class="wrap">
+    <p class="eyebrow">Калькулятор</p>
+    <h2>Сколько будет стоить ваш проект — за 30 секунд</h2>
+    <div class="calc">
+      <form class="calc-box" id="calc-form" onsubmit="return false">
+        <fieldset><legend>1. Что нужно</legend>
+          <label><input type="radio" name="type" value="49000" data-name="Сайт-визитка или лендинг" checked> Сайт-визитка или лендинг <span>от 49 000 ₸</span></label>
+          <label><input type="radio" name="type" value="120000" data-name="Сайт услуг (5–7 страниц)"> Сайт услуг, 5–7 страниц <span>от 120 000 ₸</span></label>
+          <label><input type="radio" name="type" value="220000" data-name="Интернет-магазин или каталог"> Интернет-магазин или каталог <span>от 220 000 ₸</span></label>
+          <label><input type="radio" name="type" value="250000" data-name="Корпоративный сайт"> Корпоративный сайт <span>от 250 000 ₸</span></label>
+          <label><input type="radio" name="type" value="0" data-name="Сайт уже есть"> Сайт уже есть <span>—</span></label>
+        </fieldset>
+        <fieldset><legend>2. Что добавить</legend>
+          <label><input type="checkbox" name="lang" data-name="казахская или английская версия"> Казахская или английская версия <span>после разбора</span></label>
+          <label><input type="checkbox" name="bot" value="89000" data-name="чат-бот с ИИ"> Чат-бот с ИИ для WhatsApp или сайта <span>89 000 ₸</span></label>
+          <label><input type="checkbox" name="crm" value="150000" data-name="Битрикс24 и заявки в CRM"> Битрикс24: все заявки в одной CRM <span>150 000 ₸</span></label>
+          <label><input type="checkbox" name="seo" value="80000" data-name="продвижение в Google и Яндексе"> Продвижение в Google и Яндексе <span>от 80 000 ₸/мес</span></label>
+        </fieldset>
+      </form>
+      <div class="calc-result" aria-live="polite">
+        <p class="calc-label">Ориентир по цене</p>
+        <p class="calc-sum" id="calc-sum">от 49 000 ₸</p>
+        <p class="calc-month" id="calc-month"></p>
+        <p class="calc-note" id="calc-note">Сайт и чат-бот вместе — скидка 20%. Точную сумму назову после короткого разговора и зафиксирую в договоре.</p>
+        <a class="btn" id="calc-wa" href="https://wa.me/77072506680" target="_blank" rel="noopener">Получить точную цену в WhatsApp</a>
+        <a class="calc-form-link" href="#contact" id="calc-to-form">или оставить заявку на сайте</a>
+      </div>
+    </div>
+    <div class="audit">
+      <div>
+        <h3>Сайт есть, а заявок нет? Бесплатный разбор за 24 часа</h3>
+        <p>Пришлите адрес сайта или Instagram. Я посмотрю, находит ли вас Google и Яндекс, удобно ли оставить заявку с телефона и где теряются клиенты, — и пришлю короткий список, что исправить в первую очередь. Бесплатно и без обязательств.</p>
+      </div>
+      <a class="btn" href="#contact" id="audit-btn">Получить разбор</a>
     </div>
   </div>
 </section>
@@ -301,7 +340,7 @@
       <input id="f-phone" name="phone" type="tel" autocomplete="tel" required />
       <label for="f-service">Что нужно</label>
       <select id="f-service" name="service">
-        <option>Сайт-визитка или лендинг</option><option>Сайт услуг</option><option>Корпоративный сайт</option><option>Интернет-магазин</option><option>Редизайн или доработка сайта</option><option>Чат-бот для WhatsApp или сайта</option><option>Битрикс24 / CRM</option><option>Продвижение сайта</option><option>Автоматизация и ИИ</option><option>Пока не знаю, нужен совет</option>
+        <option>Сайт-визитка или лендинг</option><option>Сайт услуг</option><option>Корпоративный сайт</option><option>Интернет-магазин</option><option>Редизайн или доработка сайта</option><option>Чат-бот для WhatsApp или сайта</option><option>Битрикс24 / CRM</option><option>Продвижение сайта</option><option>Автоматизация и ИИ</option><option>Бесплатный разбор: почему нет заявок</option><option>Пока не знаю, нужен совет</option>
       </select>
       <label for="f-msg">Коротко о задаче</label>
       <textarea id="f-msg" name="message" rows="4"></textarea>
@@ -398,7 +437,7 @@
 <a class="wa-float" href="https://wa.me/77072506680" aria-label="Написать в WhatsApp">WhatsApp</a>
 <link rel="stylesheet" href="/assets/chat.css?v=547d6da7" />
   <link rel="stylesheet" href="/assets/shell.css?v=de78ad98" />
-<script src="/assets/live.js?v=f8a64d04" defer></script>
+<script src="/assets/live.js?v=c0d671ea" defer></script>
 <script src="/assets/chat.js?v=82d9c7fd" defer></script>
 <script src="/assets/shell.js?v=72c5916e" defer></script>
 </body>
