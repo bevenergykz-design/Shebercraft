@@ -10,6 +10,12 @@
  *     и сохраняет заявку, если клиент написал телефон. Чат работает и без ключа.
  *
  * Ключи в config.php (не в git): 'anthropic_key', 'anthropic_model', 'tg_token', 'tg_chat_id'.
+ *
+ * Без Claude (только база знаний) отвечаем:
+ *  - посетителям из России: Claude нельзя использовать для людей, находящихся в РФ (правила Anthropic).
+ *    Признаки: страна по заголовку CDN/GeoIP, часовой пояс браузера (Москва, Самара, Екатеринбург…),
+ *    российский номер телефона в диалоге (+7 9xx/3xx/4xx/8xx; +7 7xx — Казахстан);
+ *  - сверх лимитов: 'claude_daily_limit' ответов Claude в сутки на весь сайт и 'claude_ip_daily' с одного IP.
  */
 
 header('Content-Type: application/json; charset=utf-8');
@@ -21,7 +27,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     exit;
 }
 
-$config = ['anthropic_key' => getenv('ANTHROPIC_API_KEY') ?: '', 'anthropic_model' => 'claude-haiku-5-5', 'tg_token' => '', 'tg_chat_id' => ''];
+$config = ['anthropic_key' => getenv('ANTHROPIC_API_KEY') ?: '', 'anthropic_model' => 'claude-haiku-5-5', 'tg_token' => '', 'tg_chat_id' => '',
+    'no_ai_countries' => 'RU', 'claude_daily_limit' => 300, 'claude_ip_daily' => 60];
 if (is_file(__DIR__ . '/config.php')) {
     $config = array_merge($config, (array) require __DIR__ . '/config.php');
 }
@@ -62,6 +69,36 @@ while ($messages && $messages[0]['role'] !== 'user') array_shift($messages);
 if (!$messages || end($messages)['role'] !== 'user') fail(400, 'Нужно сообщение пользователя');
 $page = mb_substr(strip_tags((string) ($in['page'] ?? '')), 0, 300, 'UTF-8');
 $lang = ($in['lang'] ?? '') === 'kk' ? 'kk' : 'ru';
+$tz = preg_replace('~[^A-Za-z/_\-]~', '', (string) ($in['tz'] ?? ''));
+
+// ---------- Откуда посетитель: Россия → без Claude ----------
+const RU_TIMEZONES = 'Europe/Moscow Europe/Kaliningrad Europe/Samara Europe/Volgograd Europe/Saratov Europe/Ulyanovsk Europe/Astrakhan Europe/Kirov Europe/Simferopol Asia/Yekaterinburg Asia/Omsk Asia/Novosibirsk Asia/Barnaul Asia/Tomsk Asia/Novokuznetsk Asia/Krasnoyarsk Asia/Irkutsk Asia/Chita Asia/Yakutsk Asia/Khandyga Asia/Vladivostok Asia/Ust-Nera Asia/Magadan Asia/Sakhalin Asia/Srednekolymsk Asia/Kamchatka Asia/Anadyr';
+
+function visitor_country() {
+    foreach (['HTTP_CF_IPCOUNTRY', 'GEOIP_COUNTRY_CODE', 'HTTP_X_COUNTRY_CODE', 'HTTP_X_GEOIP_COUNTRY'] as $h) {
+        $c = strtoupper(substr((string) ($_SERVER[$h] ?? ''), 0, 2));
+        if (preg_match('/^[A-Z]{2}$/', $c)) return $c;
+    }
+    return '';
+}
+
+/** +7 9xx / 3xx / 4xx / 8xx — Россия; +7 7xx — Казахстан. */
+function has_russian_phone($text) {
+    if (!preg_match_all('/\+?[78][\d\s\-()]{9,16}\d/u', $text, $m)) return false;
+    foreach ($m[0] as $raw) {
+        $d = preg_replace('/\D+/', '', $raw);
+        if (strlen($d) === 11 && strpos('78', $d[0]) !== false && strpos('3489', $d[1]) !== false) return true;
+    }
+    return false;
+}
+
+$country = visitor_country();
+$noAiCountries = array_filter(array_map('trim', explode(',', strtoupper((string) $config['no_ai_countries']))));
+$noAiReason = '';
+if (!empty($in['no_ai'])) $noAiReason = 'браузер уже отмечен';
+elseif ($country && in_array($country, $noAiCountries, true)) $noAiReason = "страна $country";
+elseif ($tz && in_array($tz, explode(' ', RU_TIMEZONES), true)) $noAiReason = "часовой пояс $tz";
+else foreach ($messages as $m) if ($m['role'] === 'user' && has_russian_phone($m['content'])) { $noAiReason = 'российский номер'; break; }
 
 // ======================================================================
 //  База знаний: поиск наиболее подходящих тем
@@ -254,9 +291,18 @@ function offline_reply($config, $logFile, $hits, $lastUser, $page, $kk = false) 
     return ['Точного ответа на этот вопрос у меня нет, чтобы не гадать. Могу рассказать про сайты, цифровых сотрудников, Битрикс24, цены и сроки, или передать ваш вопрос Виктору: напишите имя и телефон. Либо сразу в WhatsApp: +7 707 250-66-80.', false];
 }
 
-if (!$config['anthropic_key']) {
+// ---------- Лимиты на Claude: сверх них отвечаем по базе ----------
+$overBudget = false;
+if ($config['anthropic_key'] && !$noAiReason) {
+    $overBudget = !bump("$dir/claude_ip_" . md5($ip), 86400, (int) $config['claude_ip_daily'])
+        || !bump("$dir/claude_day", 86400, (int) $config['claude_daily_limit']);
+    if ($overBudget) chat_log($logFile, 'лимит Claude исчерпан, ответ по базе');
+}
+
+if (!$config['anthropic_key'] || $noAiReason || $overBudget) {
     [$reply, $leadSaved] = offline_reply($config, $logFile, $replyKk ? $hitsKk : $hits, $lastUser, $page, $replyKk);
-    echo json_encode(['reply' => $reply, 'lead_saved' => $leadSaved, 'mode' => 'kb'], JSON_UNESCAPED_UNICODE);
+    $mode = $noAiReason ? 'kb-region' : ($overBudget ? 'kb-limit' : 'kb');
+    echo json_encode(['reply' => $reply, 'lead_saved' => $leadSaved, 'mode' => $mode], JSON_UNESCAPED_UNICODE);
     exit;
 }
 

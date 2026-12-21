@@ -151,9 +151,13 @@
       var res = await fetch('/chat.php', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: history, page: location.pathname, lang: KK ? 'kk' : 'ru', website: form.elements.website.value })
+        body: JSON.stringify({ messages: history, page: location.pathname, lang: KK ? 'kk' : 'ru', website: form.elements.website.value,
+          tz: (function () { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } })(),
+          no_ai: (function () { try { return localStorage.getItem('sc_chat_no_ai') === '1'; } catch (e) { return false; } })() })
       });
       var data = await res.json().catch(function () { return {}; });
+      // Посетитель из России: дальше в этом браузере отвечаем только по базе знаний
+      if (data.mode === 'kb-region') { try { localStorage.setItem('sc_chat_no_ai', '1'); } catch (e) {} }
       if (res.ok && data.reply) { reply = data.reply; ok = true; }
       else reply = (data.error || T.fail) + T.wa;
     } catch (e) {
