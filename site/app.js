@@ -24,7 +24,7 @@
     docs.forEach(function (a, i) {
       a.addEventListener('click', function (e) {
         if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-        e.preventDefault(); show(i); view.showModal();
+        e.preventDefault(); show(i); view.showModal(); title.focus();
       });
     });
     document.getElementById('view-p').addEventListener('click', function () { show(current - 1); });
@@ -43,7 +43,7 @@
   fio.addEventListener('input', function () { if (fio.value.trim()) mark(false); });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (!fio.value.trim()) { mark(true); fio.focus(); return; }
+    if (!fio.value.trim()) { mark(true); fio.focus({ preventScroll: true }); setTimeout(function () { document.querySelector('label[for=fio]').scrollIntoView({ behavior: 'instant', block: 'start' }); }, 80); return; }
     var text = 'Здравствуйте! Меня зовут ' + fio.value.trim() + '. Хочу записаться на консультацию.\nТема: ' + document.getElementById('tema').value + '.';
     var msg = document.getElementById('msg').value.trim();
     if (msg) text += '\n' + msg;
