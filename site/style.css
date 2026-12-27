@@ -2,7 +2,7 @@
 --serif:Piazzolla,Georgia,serif;--sans:"Golos Text",Arial,sans-serif;--pad:clamp(20px,5vw,72px);--max:1240px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
-body{margin:0;font:400 17px/1.6 var(--sans);color:var(--ink);background:var(--white)}
+body{margin:0;overflow-wrap:break-word;font:400 17px/1.6 var(--sans);color:var(--ink);background:var(--white)}
 img{display:block;max-width:100%;height:auto}
 h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0;text-wrap:balance;word-spacing:.08em}
 .word blockquote,.doc strong{word-spacing:.08em}
@@ -166,7 +166,7 @@ dialog .big{grid-template:minmax(0,1fr)/minmax(0,1fr)}dialog .big img{height:100
  .top .tel{display:none}
  .docs.wide,.areas,.docs{grid-template-columns:minmax(0,1fr)}
  .docs.three{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.docs.three .im{height:230px;padding:12px}.docs.three img{max-height:206px}.docs.three .doc:last-child{grid-column:1/-1}.docs.three .doc:last-child .im{height:auto}
- .dbar{flex-wrap:wrap}.dbar p,.dbar a{flex:1 0 100%}.dbar a{padding:8px 0}.dbar button{flex:1}
+ .dbar{flex-wrap:wrap}.dbar p,.dbar a{flex:1 0 100%}.dbar a{padding:8px 0}.dbar button{flex:1 1 auto}
  dialog .big{height:60vh}
 }
 @media(max-width:400px){.cases dt{font-size:15px}h1{font-size:34px}h2{font-size:28px}h3{font-size:20px;overflow-wrap:anywhere}.btn{padding-inline:14px}.top .tel{font-size:15px}.name b{font-size:18px}}
