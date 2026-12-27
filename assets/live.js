@@ -54,6 +54,7 @@
       err = KK ? '' : (data.error || '');
     } catch (x) {}
     if (ok) {
+      if (window.ym) ym(113697899, 'reachGoal', 'form_sent');
       form.reset();
       status.textContent = T.ok;
       status.classList.add('ok');
@@ -101,3 +102,14 @@
   var ab = document.getElementById('audit-btn');
   if (ab) ab.addEventListener('click', function () { preset('Бесплатный разбор: почему нет заявок', 'Адрес сайта или Instagram: '); });
 })();
+
+// Цели Метрики: клики по контактам
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a || !window.ym) return;
+  var h = a.getAttribute('href'), g = /wa\.me\//.test(h) ? 'whatsapp_click'
+    : /t\.me\//.test(h) ? 'telegram_click'
+    : /^tel:/.test(h) ? 'phone_click'
+    : /^mailto:/.test(h) ? 'email_click' : '';
+  if (g) ym(113697899, 'reachGoal', g);
+}, true);
